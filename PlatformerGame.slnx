@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PlatformerGame/PlatformerGame.vcxproj" Id="7aa02b67-99d7-4ad5-81ec-d5185628464e" />
+</Solution>
